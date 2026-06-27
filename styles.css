@@ -1,5 +1,5 @@
 body {
-    background-color: #1a1a2e;
+    background-color: #0b052e;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -10,8 +10,8 @@ body {
 }
 
 h1 {
-    color: white;
-    margin-bottom: 20px;
+    color: rgb(236, 236, 236);
+    margin-bottom: 50px;
 }
 
 input {
@@ -20,7 +20,7 @@ input {
     border-radius: 8px;
     font-size: 18px;
     text-align: right;
-    background: #0f3460;
+    background: #ff03c0;
     color: white;
     width: 140px;
     margin: 5px;
@@ -49,7 +49,8 @@ button:hover {
 }
 
 .Ergebnis {
-    color: white;
+    background: #ff03c0;
+        color: white;
     font-size: 24px;
     margin-top: 16px;
 }
