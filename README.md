@@ -1,1 +1,1 @@
-# Calculator
+# EasyCalc
